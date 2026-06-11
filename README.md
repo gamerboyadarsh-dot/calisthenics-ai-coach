@@ -20,4 +20,4 @@ Rather than relying on traditional `O(n)` `if-elif` ladders, this system is engi
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/YourUsername/calisthenics-ai-coach.git](https://github.com/YourUsername/calisthenics-ai-coach.git)
+   git clone [https://github.com/gamerboyadarsh-dot/calisthenics-ai-coach.git](https://github.com/gamerboyadarsh-dot/calisthenics-ai-coach.git)
